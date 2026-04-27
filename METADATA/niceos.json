@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pathspec:python3-pathspec:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pathspec@0.12.1",
+    "purl_rpm": "pkg:rpm/python3-pathspec@0.12.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pathspec",
+      "version": "0.12.1"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4881c3830b0688c67ca18a8b4a588848255f3a6f1ea85fabd398d70d6a7be88d",
+  "metadata_format": 2,
+  "package_dir": "python3-pathspec",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pathspec.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pathspec-0.12.1.tar.gz",
+        "gost12": "dc03b12888b4f1eb6dcf51a3e6e5127767f15963bdc5e255e4070168adfe53c8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pathspec-0.12.1.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/p/pathspec/pathspec-0.12.1.tar.gz",
+        "sha256": "a482d51503a1ab33b1c67a6c3813a26953dbdc71c31dacaef9a838c4e29f5712",
+        "size": 51043,
+        "token": "https://files.pythonhosted.org/packages/source/p/pathspec/pathspec-0.12.1.tar.gz",
+        "wanted": "pathspec-0.12.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.12.1-1",
+    "gost12": "4e1aac7369a017c67cf5b10dbceff28d1948a30ba70708ecf83a02cb623693e1",
+    "license": "MIT",
+    "name_tag": "python3-pathspec",
+    "preprocessed_sha256": "37257de9f9b6bad3e49175c88f30931f35d8403f5157f95d9e7abd368eb2a7e1",
+    "release": "1",
+    "sha256": "596af7e6a0206721ffe124ffd65b8b6a2dffbe06af6a4b5347945b103dbf48f7",
+    "summary": "The pathspec library for matching file path patterns in Python",
+    "url": "https://pypi.org/project/pathspec",
+    "version": "0.12.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pathspec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-pathspec",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pathspec"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.12.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "596af7e6a0206721ffe124ffd65b8b6a2dffbe06af6a4b5347945b103dbf48f7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4881c3830b0688c67ca18a8b4a588848255f3a6f1ea85fabd398d70d6a7be88d"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pathspec@0.12.1-1",
+      "type": "library",
+      "version": "0.12.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a482d51503a1ab33b1c67a6c3813a26953dbdc71c31dacaef9a838c4e29f5712"
+        }
+      ],
+      "name": "pathspec-0.12.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/p/pathspec/pathspec-0.12.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pathspec-0.12.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pathspec",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pathspec"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pathspec"
+        }
+      ],
+      "purl": "pkg:pypi/pathspec@0.12.1",
+      "type": "library",
+      "version": "0.12.1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pathspec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-pathspec",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pathspec"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.12.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "596af7e6a0206721ffe124ffd65b8b6a2dffbe06af6a4b5347945b103dbf48f7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4881c3830b0688c67ca18a8b4a588848255f3a6f1ea85fabd398d70d6a7be88d"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pathspec@0.12.1-1",
+      "type": "library",
+      "version": "0.12.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
